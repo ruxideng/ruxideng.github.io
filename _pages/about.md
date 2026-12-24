@@ -18,6 +18,7 @@ Currently, I work as a research intern with the <a href="https://qwen.ai/qwencha
   <div markdown="1">
 **Harvard University**<br>
 Master of Engineering in **Computational Science and Engineering**<br>
+GPA: **4.0**/4.0<br>
   </div>
 </div>
 
@@ -26,6 +27,7 @@ Master of Engineering in **Computational Science and Engineering**<br>
   <div markdown="1">
 **Massachusetts Institute of Technology**<br>
 Cross Registration in **EECS Department**<br>
+GPA: **5.0**/5.0<br>
   </div>
 </div>
 
