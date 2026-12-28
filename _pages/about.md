@@ -18,7 +18,7 @@ Currently, I work as a research intern with the <a href="https://qwen.ai/qwencha
   <div markdown="1">
 **Harvard University**<br>
 Master of Engineering in **Computational Science and Engineering**<br>
-GPA: **4.0** / 4.0<br>
+GPA: **4.0**/4.0<br>
   </div>
 </div>
 
@@ -27,7 +27,7 @@ GPA: **4.0** / 4.0<br>
   <div markdown="1">
 **Massachusetts Institute of Technology**<br>
 Cross Registration in **EECS Department**<br>
-GPA: **5.0** / 5.0<br>
+GPA: **5.0**/5.0<br>
   </div>
 </div>
 
@@ -43,7 +43,7 @@ Graduated with **Highest Honors**
 <div style="display:flex; align-items:center; gap:20px; margin-bottom:12px;" markdown="1">
   <img src="/images/zju.png" width="147">
   <div markdown="1">
-**Zhejiang University**, July 2026<br>
+**Zhejiang University**, June 2026<br>
 Bachelor of Engineering in **Electronic and Computer Engineering**<br>
 Graduated with **Highest Honors**<br>
 Ranked **1st** out of 65
