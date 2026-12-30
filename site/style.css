@@ -38,12 +38,13 @@ nav::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100px; 
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 
 /* About */
-#about { padding-block: 72px 76px; }
+/* The space follows the window height, so the first screen ends right under the second school's name. */
+#about { --gap: clamp(36px, 50vh - 343px, 72px); padding-block: var(--gap) calc(var(--gap) + 4px); }
 .me img { width: var(--photo); border-radius: 14px; box-shadow: 0 0 0 1px var(--line); }
 .links { display: flex; justify-content: center; gap: 12px; margin-top: 12px; font-size: 25px; }
 .links a { padding: 6px; margin-inline: -6px; color: var(--ink); transition: color .15s; }
 .links a:hover { color: var(--link); }
-h1 { font-size: clamp(2.7rem, 4.6vw, 3.7rem); line-height: 1.05; letter-spacing: -.02em; }
+h1 { font-size: clamp(2.3rem, 3.4vw, 2.8rem); line-height: 1.05; letter-spacing: -.02em; }
 .role { margin: 12px 0 24px; font-size: 1.1em; line-height: 1.45; }
 .bio { max-width: 47.2em; }
 .bio p + p + p { margin-top: 1em; }
